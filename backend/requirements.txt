@@ -1,0 +1,53 @@
+# fastapi>=0.104.0,<0.115.0
+# uvicorn[standard]>=0.23.0
+# requests>=2.31.0
+# beautifulsoup4>=4.12.0
+# python-dotenv>=1.0.0
+# groq>=0.4.0
+# langchain==0.3.7
+# langchain-groq==0.2.1
+# langchain-community==0.3.7
+# langchain-core>=0.3.17,<0.4.0
+# pydantic>=2.7.4,<3.0.0
+# python-multipart>=0.0.6
+# pytest>=7.4.0
+
+# -----------------------------
+# Core API
+# -----------------------------
+fastapi>=0.104.0,<0.115.0
+uvicorn[standard]>=0.23.0,<0.30.0
+python-multipart>=0.0.6
+
+# -----------------------------
+# Networking & scraping
+# -----------------------------
+requests>=2.31.0,<3.0.0
+beautifulsoup4>=4.12.0,<5.0.0
+
+# -----------------------------
+# Environment & config
+# -----------------------------
+python-dotenv>=1.0.0
+
+# -----------------------------
+# LLM stack
+# -----------------------------
+groq>=0.4.0,<1.0.0
+langchain==0.3.7
+langchain-groq==0.2.1
+langchain-community==0.3.7
+langchain-core>=0.3.17,<0.4.0
+
+# -----------------------------
+# Validation & typing
+# -----------------------------
+pydantic>=2.7.4,<3.0.0
+typing-extensions>=4.8.0
+
+# -----------------------------
+# Testing
+# -----------------------------
+pytest>=7.4.0,<9.0.0
+playwright>=1.40.0
+

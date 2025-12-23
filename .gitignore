@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Node
+node_modules/
+frontend-react/.env
+backend/ .env
+
+# Playwright
+playwright/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
